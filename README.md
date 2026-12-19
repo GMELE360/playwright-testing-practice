@@ -70,7 +70,3 @@ Esta práctica forma parte de mi proceso de aprendizaje y fortalecimiento de hab
 ## 7. Sitio utilizado para las pruebas
 
 [SauceDemo](https://www.saucedemo.com/)
-
-## 8. Autora
-
-Práctica desarrollada como parte de mi formación en automatización de pruebas de software.
